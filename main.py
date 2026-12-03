@@ -8,6 +8,8 @@ from pathlib import Path
 
 # One line: the last words of a phone battery at one percent.
 # One line, 122 characters, within the 1-200 character limit.
+# Entry is 122 chars of a 200-char limit; entry.txt has no trailing newline.
+# Verified 2026-12-03: run exits 0, entry.txt byte-exact, no trailing newline.
 LINE = "Tell the charger I loved him, tell the cloud I never trusted him — and tell my owner the flashlight was on the whole time."
 
 
